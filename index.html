@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>A Little Surprise ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="locked">
+    <div id="fx"></div>
+    <canvas id="conf"></canvas>
+
+    <!-- PASSWORD GATE -->
+    <div id="gate">
+        <div class="gbox" id="gbox">
+            <div class="lock">🔐</div>
+            <h1>A little surprise is waiting for you...</h1>
+            <p>Whisper the secret word to open it.</p>
+            <input id="pw" type="password" placeholder="Password" autocomplete="off" autocapitalize="off" aria-label="Password">
+            <button class="btn" id="go">Unlock ❤️</button>
+            <div id="err" role="alert"></div>
+        </div>
+    </div>
+
+    <main id="site" style="visibility:hidden">
+        <section id="hero">
+            <svg viewBox="0 0 32 29" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4a7b9"/><stop offset="1" stop-color="#b3294e"/></linearGradient></defs><path fill="url(#hg)" d="M23.6 0c-3 0-5.4 1.5-7.6 4.2C13.800 1.500 11.400 0 8.400 0 3.600 0 0 3.800 0 8.700c0 9.100 16 20.300 16 20.300s16-11.200 16-20.300C32 3.800 28.400 0 23.600 0z"/></svg>
+            <h2>Happy Birthday, My Favorite Person ❤️</h2>
+            <p>Today the whole world is a little brighter, because you were born.</p>
+            <div><button class="btn" id="open">Open Your Surprise</button></div>
+        </section>
+
+        <section id="scratch">
+            <h2>Little Things I Want You To Know ❤️</h2>
+            <p class="sub">Scratch each letter with your finger or mouse to reveal what's inside.</p>
+            <div class="grid" id="cards"></div>
+        </section>
+
+        <section id="gallery">
+            <h2>Our Beautiful Memories 📸</h2>
+            <p class="sub">Every picture is a little proof that we were happy.</p>
+            <div class="gal" id="gal"></div>
+        </section>
+
+        <section id="video">
+            <h2>A Little Piece of My Heart 🎬</h2>
+            <p class="sub">Press play. Turn the sound up. Smile.</p>
+            <div class="vf">
+                <div class="in">
+                    <!-- 🎬 REPLACE THE VIDEO: change the path in CONFIG.video below (MP4) -->
+                    <video id="vid" controls playsinline preload="metadata" src="video/our-video.mp4"></video>
+                    <button id="vp" aria-label="Play video"><span>▶</span></button>
+                    <div id="vnote">Add your MP4 at the path set in CONFIG.video ♥</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="letter">
+            <h2>A Letter From My Heart</h2>
+            <p class="sub">Written just for you.</p>
+            <div class="paper">
+                <div id="typed"></div>
+            </div>
+        </section>
+
+        <section id="final">
+            <h2>Make a Wish ✨</h2>
+            <svg class="cake" id="cake" viewBox="0 0 300 260" aria-label="Birthday cake with candles">
+    <ellipse cx="150" cy="238" rx="135" ry="14" fill="rgba(109,26,54,.2)"/>
+    <rect x="30" y="150" width="240" height="84" rx="14" fill="#f4a7b9"/>
+    <path d="M30 168c20 18 30-6 50 8s30-8 50 8 30-8 50 8 30-8 50 8 20-6 40-4V150H30z" fill="#fff8f0"/>
+    <rect x="60" y="100" width="180" height="56" rx="12" fill="#e0607e"/>
+    <path d="M60 116c15 16 25-4 40 8s25-8 40 8 25-8 40 8 25-8 40 8 15-6 20-4v-24H60z" fill="#fff8f0"/>
+    <g fill="#c9a24b"><circle cx="70" cy="200" r="5"/><circle cx="110" cy="210" r="5"/><circle cx="150" cy="200" r="5"/><circle cx="190" cy="210" r="5"/><circle cx="230" cy="200" r="5"/></g>
+    <g fill="#b3294e" font-size="22" text-anchor="middle"><text x="95" y="140">♥</text><text x="150" y="140">♥</text><text x="205" y="140">♥</text></g>
+    <g id="candles"></g>
+  </svg>
+            <button class="btn" id="blow">Blow Out the Candles 🕯️</button>
+            <p id="wish">May every wish you make come true, my love. Happy Birthday. ❤️<br>I love you, today and always.</p>
+        </section>
+    </main>
+
+    <div id="lb"><button class="x" aria-label="Close">✕</button><button class="p" aria-label="Previous">‹</button><button class="n" aria-label="Next">›</button>
+        <figure>
+            <div id="lbm"></div>
+            <figcaption id="lbc"></figcaption>
+        </figure>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
