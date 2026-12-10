@@ -1,11 +1,11 @@
 :root {
-    --blush: #f9d5dc;
-    --pink: #f4a7b9;
-    --rose: #e0607e;
+    --blush: #dce9f7;
+    --pink: #8fb4e3;
+    --rose: #3b6fc4;
     --cream: #fff8f0;
-    --burg: #6d1a36;
+    --burg: #14284b;
     --gold: #c9a24b;
-    --ink: #4a1426;
+    --ink: #10213f;
     --serif: 'Cormorant Garamond', Georgia, serif;
     --script: 'Great Vibes', 'Brush Script MT', cursive;
     --hand: 'Caveat', 'Segoe Print', cursive;
@@ -24,7 +24,7 @@ html {
 body {
     font-family: var(--serif);
     color: var(--ink);
-    background: linear-gradient(160deg, #fff3ee, #fbdce3 55%, #f4c3d0);
+    background: linear-gradient(160deg, #f6f9ff, #dbe8f8 55%, #bcd3ef);
     background-attachment: fixed;
     overflow-x: hidden;
     font-size: 20px;
@@ -109,7 +109,7 @@ h2 {
     padding: 15px 38px;
     font-size: 1.15rem;
     letter-spacing: .04em;
-    box-shadow: 0 10px 30px rgba(109, 26, 54, .35);
+    box-shadow: 0 10px 30px rgba(20, 40, 75, .35);
     transition: .3s;
 }
 
@@ -133,7 +133,7 @@ input:focus-visible {
     display: grid;
     place-items: center;
     padding: 20px;
-    background: radial-gradient(circle at 50% 40%, #fff1ec, #f7c6d3 60%, #d98ca2);
+    background: radial-gradient(circle at 50% 40%, #f4f8ff, #c5d9f2 60%, #8fb0d8);
     transition: opacity 1.4s, transform 1.4s;
 }
 
@@ -151,7 +151,7 @@ input:focus-visible {
     background: rgba(255, 255, 255, .55);
     backdrop-filter: blur(10px);
     border: 1px solid rgba(201, 162, 75, .6);
-    box-shadow: 0 20px 60px rgba(109, 26, 54, .25);
+    box-shadow: 0 20px 60px rgba(20, 40, 75, .25);
     text-align: center;
 }
 
@@ -237,10 +237,10 @@ input:focus-visible {
     gap: 10px;
 }
 
-#hero svg {
-    width: clamp(110px, 26vw, 170px);
-    margin: 0 auto;
-    filter: drop-shadow(0 0 25px rgba(224, 96, 126, .6));
+.hero-ico {
+    font-size: clamp(5rem, 18vw, 8rem);
+    line-height: 1;
+    filter: drop-shadow(0 0 25px rgba(59, 111, 196, .5));
     animation: beat 1.8s infinite;
 }
 
@@ -270,7 +270,7 @@ input:focus-visible {
     height: 230px;
     border-radius: 14px;
     background: #fffdf7;
-    box-shadow: 0 12px 30px rgba(109, 26, 54, .2);
+    box-shadow: 0 12px 30px rgba(20, 40, 75, .2);
     overflow: hidden;
     touch-action: none;
     transition: transform .3s;
@@ -290,7 +290,7 @@ input:focus-visible {
     font-size: 1.45rem;
     line-height: 1.35;
     color: var(--burg);
-    background: repeating-linear-gradient(transparent 0 31px, rgba(224, 96, 126, .18) 31px 32px), #fffdf7;
+    background: repeating-linear-gradient(transparent 0 31px, rgba(59, 111, 196, .18) 31px 32px), #fffdf7;
 }
 
 .card canvas {
@@ -337,7 +337,7 @@ input:focus-visible {
     background: #fff;
     padding: 12px 12px 18px;
     border-radius: 22px;
-    box-shadow: 0 14px 36px rgba(109, 26, 54, .2);
+    box-shadow: 0 14px 36px rgba(20, 40, 75, .2);
     cursor: pointer;
     opacity: 0;
     transform: translateY(50px) scale(.95);
@@ -351,14 +351,14 @@ input:focus-visible {
 
 .ph.in:hover {
     transform: translateY(-8px) rotate(1.2deg);
-    box-shadow: 0 22px 50px rgba(109, 26, 54, .32);
+    box-shadow: 0 22px 50px rgba(20, 40, 75, .32);
 }
 
 .ph .im {
     aspect-ratio: 4/5;
     border-radius: 14px;
     overflow: hidden;
-    background: linear-gradient(135deg, var(--blush), #fff3ee);
+    background: linear-gradient(135deg, var(--blush), #f6f9ff);
     display: grid;
     place-items: center;
 }
@@ -375,7 +375,7 @@ input:focus-visible {
 }
 
 .ph .im.empty::after {
-    content: "♥\A Add photo";
+    content: "📷\A Add photo";
     white-space: pre;
     font-size: 1.1rem;
     color: var(--rose);
@@ -394,7 +394,7 @@ input:focus-visible {
     position: fixed;
     inset: 0;
     z-index: 90;
-    background: rgba(60, 10, 26, .92);
+    background: rgba(10, 22, 45, .92);
     display: none;
     place-items: center;
     padding: 20px;
@@ -423,7 +423,7 @@ input:focus-visible {
     max-height: 74vh;
     border-radius: 16px;
     border: 6px solid #fff;
-    box-shadow: 0 0 60px rgba(244, 167, 185, .5);
+    box-shadow: 0 0 60px rgba(143, 180, 227, .5);
 }
 
 #lb .big {
@@ -470,94 +470,6 @@ input:focus-visible {
     top: 50%;
 }
 
-/* ===== VIDEO ===== */
-
-#video {
-    background: linear-gradient(180deg, transparent, rgba(109, 26, 54, .92) 12%, #3d0b1e 88%, transparent);
-    color: var(--cream);
-}
-
-#video h2 {
-    color: #ffe3ea;
-    text-shadow: 0 0 30px rgba(244, 167, 185, .7);
-}
-
-.vf {
-    position: relative;
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 12px;
-    border-radius: 26px;
-    background: linear-gradient(135deg, var(--gold), #f3dc9b, var(--gold));
-    box-shadow: 0 0 80px rgba(224, 96, 126, .55);
-}
-
-.vf .in {
-    position: relative;
-    border-radius: 16px;
-    overflow: hidden;
-    background: #1a0510;
-    aspect-ratio: 16/9;
-}
-
-.vf video {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    background: #1a0510;
-}
-
-#vp {
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    background: radial-gradient(circle, rgba(224, 96, 126, .25), rgba(26, 5, 16, .55));
-    border: 0;
-    transition: opacity .5s;
-    width: 100%;
-}
-
-#vp.hide {
-    opacity: 0;
-    pointer-events: none;
-}
-
-#vp span {
-    width: 92px;
-    height: 92px;
-    border-radius: 50%;
-    background: rgba(255, 248, 240, .95);
-    color: var(--rose);
-    display: grid;
-    place-items: center;
-    font-size: 2.4rem;
-    padding-left: 8px;
-    animation: ring 2s infinite;
-}
-
-@keyframes ring {
-    0% {
-        box-shadow: 0 0 0 0 rgba(244, 167, 185, .8);
-    }
-
-    100% {
-        box-shadow: 0 0 0 38px rgba(244, 167, 185, 0);
-    }
-}
-
-#vnote {
-    position: absolute;
-    bottom: 62px;
-    left: 0;
-    right: 0;
-    font-size: .95rem;
-    font-style: italic;
-    opacity: .8;
-    display: none;
-}
-
 /* ===== LETTER ===== */
 
 #letter .paper {
@@ -567,7 +479,7 @@ input:focus-visible {
     padding: clamp(28px, 6vw, 70px);
     border-radius: 6px;
     background: repeating-linear-gradient(transparent 0 37px, rgba(201, 162, 75, .25) 37px 38px), #fffdf5;
-    box-shadow: 0 20px 60px rgba(109, 26, 54, .25);
+    box-shadow: 0 20px 60px rgba(20, 40, 75, .25);
     position: relative;
     min-height: 420px;
 }
